@@ -1,96 +1,96 @@
 date,kode_kota,kota,kode_kecamatan,kecamatan,kode_kelurahan,kelurahan,kategori,variabel,agregasi,nilai,satuan,source_granularity,station_name,fetched_at_utc
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,max,95,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,mean,87,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,min,73,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,max,30,°C,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,mean,27.5,°C,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,min,26,°C,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,mean,95,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,min,83,%,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,wd,mode,SW,,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,weather_desc,mode,Hujan Ringan,,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,max,5.7,km/jam,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,mean,3.52,km/jam,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,min,0.9,km/jam,kelurahan,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:08:53Z
-2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:08:53Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,max,97,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,mean,89.25,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,min,76,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,max,26,°C,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,mean,23.25,°C,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,min,22,°C,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,max,99,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,mean,95.25,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,min,88,%,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,wd,mode,W,,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,weather_desc,mode,Hujan Ringan,,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,max,10.9,km/jam,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,mean,4.77,km/jam,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,min,0.2,km/jam,kelurahan,,2026-12-30T04:08:54Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:08:53Z
-2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:08:53Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,max,92,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,mean,84.25,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,min,79,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,max,29,°C,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,mean,28,°C,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,min,27,°C,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,mean,100,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,min,100,%,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,wd,mode,NW,,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,weather_desc,mode,Berawan,,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,max,12.7,km/jam,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,mean,8.18,km/jam,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,min,4.1,km/jam,kelurahan,,2026-12-30T04:08:56Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,polusi_udara,pm25,latest,28.3,µg/m³,station,Semarang,2026-12-30T04:08:53Z
-2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,polusi_udara,pm25_category,latest,Sedang,,station,Semarang,2026-12-30T04:08:53Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,max,83,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,mean,76.75,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,min,70,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,max,34,°C,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,mean,30.25,°C,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,min,28,°C,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,max,63,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,mean,35.25,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,min,18,%,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,wd,mode,SW,,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,weather_desc,mode,Cerah,,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,max,27.8,km/jam,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,mean,17.58,km/jam,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,min,9.2,km/jam,kelurahan,,2026-12-30T04:08:57Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:08:53Z
-2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:08:53Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,max,83,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,mean,80.75,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,min,77,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,max,29,°C,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,mean,28.25,°C,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,min,28,°C,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,mean,96,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,min,90,%,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,wd,mode,NE,,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,weather_desc,mode,Berawan,,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,max,16.3,km/jam,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,mean,13.6,km/jam,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,min,10.9,km/jam,kelurahan,,2026-12-30T04:08:59Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:08:53Z
-2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:08:53Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,max,95,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,mean,87.6,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,hu,min,75,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,max,30,°C,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,mean,27.4,°C,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,t,min,26,°C,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,max,99,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,mean,85.6,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,tcc,min,35,%,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,wd,mode,SW,,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,weather_desc,mode,Hujan Ringan,,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,max,5.7,km/jam,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,mean,3.72,km/jam,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,cuaca,ws,min,0.9,km/jam,kelurahan,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:24:28Z
+2026-12-30,31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:24:28Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,max,97,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,mean,87.6,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,hu,min,66,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,max,28,°C,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,mean,23.6,°C,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,t,min,22,°C,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,mean,90.4,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,tcc,min,63,%,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,wd,mode,W,,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,weather_desc,mode,Hujan Ringan,,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,max,10.9,km/jam,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,mean,3.94,km/jam,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,cuaca,ws,min,0.2,km/jam,kelurahan,,2026-12-30T04:24:29Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:24:28Z
+2026-12-30,32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:24:28Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,max,92,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,mean,84.25,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,hu,min,79,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,max,29,°C,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,mean,28,°C,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,t,min,27,°C,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,mean,100,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,tcc,min,100,%,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,wd,mode,NW,,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,weather_desc,mode,Berawan,,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,max,12.7,km/jam,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,mean,8.18,km/jam,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,cuaca,ws,min,4.1,km/jam,kelurahan,,2026-12-30T04:24:31Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,polusi_udara,pm25,latest,22.8,µg/m³,station,Semarang,2026-12-30T04:24:28Z
+2026-12-30,33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto,polusi_udara,pm25_category,latest,Sedang,,station,Semarang,2026-12-30T04:24:28Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,max,83,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,mean,76.75,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,hu,min,70,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,max,34,°C,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,mean,30.25,°C,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,t,min,28,°C,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,max,63,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,mean,35.25,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,tcc,min,18,%,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,wd,mode,SW,,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,weather_desc,mode,Cerah,,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,max,27.8,km/jam,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,mean,17.57,km/jam,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,cuaca,ws,min,9.2,km/jam,kelurahan,,2026-12-30T04:24:32Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:24:28Z
+2026-12-30,53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:24:28Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,max,83,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,mean,80.75,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,hu,min,77,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,max,29,°C,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,mean,28.25,°C,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,t,min,28,°C,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,max,100,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,mean,96,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,tcc,min,90,%,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,max,,m,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,mean,,m,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,vs,min,,m,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,wd,mode,NE,,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,weather_desc,mode,Berawan,,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,max,16.3,km/jam,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,mean,13.6,km/jam,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,cuaca,ws,min,10.9,km/jam,kelurahan,,2026-12-30T04:24:34Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,polusi_udara,pm25,latest,,µg/m³,station,,2026-12-30T04:24:28Z
+2026-12-30,64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala,polusi_udara,pm25_category,latest,,,station,,2026-12-30T04:24:28Z

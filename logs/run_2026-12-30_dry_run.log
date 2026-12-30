@@ -1,3 +1,12 @@
 2026-12-30T04:08:53Z [INFO] === Mulai Dry-Run 5 Kelurahan | date=2026-12-30 ===
 2026-12-30T04:08:53Z [INFO] PM2.5 aktif: 19 stasiun BMKG.
 2026-12-30T04:08:59Z [INFO] === Selesai Dry-Run | sukses=5 | gagal=0 | baris=95 | durasi=6.1s ===
+2026-12-30T04:24:27Z [INFO] === Mulai BMKG Daily Pipeline | date=2026-12-30 | dry_run=True ===
+2026-12-30T04:24:27Z [INFO] Master wilayah tervalidasi: 450 total kelurahan. Target eksekusi: 5 kelurahan.
+2026-12-30T04:24:28Z [INFO] PM2.5 berhasil diunduh: 18 stasiun aktif di BMKG.
+2026-12-30T04:24:28Z [INFO] PM2.5 33.74 (Kota Semarang): stasiun aktif 'Semarang' | nilai=22.8 µg/m³ | kategori=Sedang | waktu=2026-12-30T10:00:00+07:00
+2026-12-30T04:24:28Z [INFO] PM2.5 31.73 (Kota Administrasi Jakarta Barat): tidak ada stasiun BMKG aktif -> nilai diisi NULL/kosong.
+2026-12-30T04:24:28Z [INFO] PM2.5 32.73 (Kota Bandung): tidak ada stasiun BMKG aktif -> nilai diisi NULL/kosong.
+2026-12-30T04:24:28Z [INFO] PM2.5 64.74 (Kota Bontang): tidak ada stasiun BMKG aktif -> nilai diisi NULL/kosong.
+2026-12-30T04:24:28Z [INFO] PM2.5 53.71 (Kota Kupang): tidak ada stasiun BMKG aktif -> nilai diisi NULL/kosong.
+2026-12-30T04:24:34Z [INFO] === Selesai | sukses=5 (resume=0) | gagal=0 (0.00%) | baris_harian=95 | total_master=95 | durasi=6.7s ===
