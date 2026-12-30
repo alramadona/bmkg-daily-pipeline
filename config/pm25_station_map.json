@@ -1,0 +1,31 @@
+{
+  "_comment": "Pemetaan resmi stasiun PM2.5 BMKG (https://www.bmkg.go.id/publik/pm25) ke 5 kota target. Isi null jika tidak ada stasiun BMKG aktif di dalam kota tersebut (data akan dicatat kosong/NULL tanpa estimasi).",
+  "cities": {
+    "33.74": {
+      "nama_kota": "Kota Semarang",
+      "timezone": "Asia/Jakarta",
+      "station_aliases": ["Semarang"]
+    },
+    "31.73": {
+      "nama_kota": "Kota Administrasi Jakarta Barat",
+      "timezone": "Asia/Jakarta",
+      "station_aliases": [],
+      "_note": "Tidak ada stasiun PM2.5 BMKG di dalam wilayah ADM2 31.73. Stasiun DKI terdekat adalah 'Kemayoran' (Jakarta Pusat)."
+    },
+    "32.73": {
+      "nama_kota": "Kota Bandung",
+      "timezone": "Asia/Jakarta",
+      "station_aliases": []
+    },
+    "64.74": {
+      "nama_kota": "Kota Bontang",
+      "timezone": "Asia/Makassar",
+      "station_aliases": []
+    },
+    "53.71": {
+      "nama_kota": "Kota Kupang",
+      "timezone": "Asia/Makassar",
+      "station_aliases": []
+    }
+  }
+}

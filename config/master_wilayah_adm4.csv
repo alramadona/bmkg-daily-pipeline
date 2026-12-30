@@ -1,0 +1,451 @@
+kode_kota,nama_kota,kode_kecamatan,nama_kecamatan,kode_kelurahan,nama_kelurahan
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1001,Cengkareng Barat
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1002,Duri Kosambi
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1003,Rawa Buaya
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1004,Kedaung Kali Angke
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1005,Kapuk
+31.73,Kota Administrasi Jakarta Barat,31.73.01,Cengkareng,31.73.01.1006,Cengkareng Timur
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1001,Grogol
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1002,Tanjung Duren Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1003,Tomang
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1004,Jelambar
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1005,Tanjung Duren Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1006,Jelambar Baru
+31.73,Kota Administrasi Jakarta Barat,31.73.02,Grogol Petamburan,31.73.02.1007,Wijaya Kusuma
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1001,Taman Sari
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1002,Krukut
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1003,Maphar
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1004,Tangki
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1005,Mangga Besar
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1006,Keagungan
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1007,Glodok
+31.73,Kota Administrasi Jakarta Barat,31.73.03,Taman Sari,31.73.03.1008,Pinangsia
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1001,Tambora
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1002,Kali Anyar
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1003,Duri Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1004,Tanah Sereal
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1005,Krendang
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1006,Jembatan Besi
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1007,Angke
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1008,Jembatan Lima
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1009,Pekojan
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1010,Roa Malaka
+31.73,Kota Administrasi Jakarta Barat,31.73.04,Tambora,31.73.04.1011,Duri Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1001,Kebon Jeruk
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1002,Sukabumi Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1003,Sukabumi Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1004,Kelapa Dua
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1005,Duri Kepa
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1006,Kedoya Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.05,Kebon Jeruk,31.73.05.1007,Kedoya Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.06,Kalideres,31.73.06.1001,Kalideres
+31.73,Kota Administrasi Jakarta Barat,31.73.06,Kalideres,31.73.06.1002,Semanan
+31.73,Kota Administrasi Jakarta Barat,31.73.06,Kalideres,31.73.06.1003,Tegal Alur
+31.73,Kota Administrasi Jakarta Barat,31.73.06,Kalideres,31.73.06.1004,Kamal
+31.73,Kota Administrasi Jakarta Barat,31.73.06,Kalideres,31.73.06.1005,Pegadungan
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1001,Palmerah
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1002,Slipi
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1003,Kota Bambu Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1004,Jatipulo
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1005,Kemanggisan
+31.73,Kota Administrasi Jakarta Barat,31.73.07,Pal Merah,31.73.07.1006,Kota Bambu Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1001,Kembangan Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1002,Meruya Utara
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1003,Meruya Selatan
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1004,Srengseng
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1005,Joglo
+31.73,Kota Administrasi Jakarta Barat,31.73.08,Kembangan,31.73.08.1006,Kembangan Selatan
+32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1001,Sukarasa
+32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1002,Gegerkalong
+32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1003,Isola
+32.73,Kota Bandung,32.73.01,Sukasari,32.73.01.1004,Sarijadi
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1001,Cipaganti
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1002,Lebak Gede
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1003,Sadang Serang
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1004,Dago
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1005,Sekeloa
+32.73,Kota Bandung,32.73.02,Coblong,32.73.02.1006,Lebak Siliwangi
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1001,Babakan Ciparay
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1002,Babakan
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1003,Sukahaji
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1004,Margahayu Utara
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1005,Margasuka
+32.73,Kota Bandung,32.73.03,Babakan Ciparay,32.73.03.1006,Cirangrang
+32.73,Kota Bandung,32.73.04,Bojongloa Kaler,32.73.04.1001,Kopo
+32.73,Kota Bandung,32.73.04,Bojongloa Kaler,32.73.04.1002,Babakan Tarogong
+32.73,Kota Bandung,32.73.04,Bojongloa Kaler,32.73.04.1003,Jamika
+32.73,Kota Bandung,32.73.04,Bojongloa Kaler,32.73.04.1004,Babakan Asih
+32.73,Kota Bandung,32.73.04,Bojongloa Kaler,32.73.04.1005,Suka Asih
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1001,Maleber
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1002,Dungus Cariang
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1003,Ciroyom
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1004,Kebon Jeruk
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1005,Garuda
+32.73,Kota Bandung,32.73.05,Andir,32.73.05.1006,Campaka
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1001,Husein Sastranegara
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1002,Arjuna
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1003,Pajajaran
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1004,Pasirkaliki
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1005,Pamoyanan
+32.73,Kota Bandung,32.73.06,Cicendo,32.73.06.1006,Sukaraja
+32.73,Kota Bandung,32.73.07,Sukajadi,32.73.07.1001,Pasteur
+32.73,Kota Bandung,32.73.07,Sukajadi,32.73.07.1002,Cipedes
+32.73,Kota Bandung,32.73.07,Sukajadi,32.73.07.1003,Sukawarna
+32.73,Kota Bandung,32.73.07,Sukajadi,32.73.07.1004,Sukagalih
+32.73,Kota Bandung,32.73.07,Sukajadi,32.73.07.1005,Sukabungah
+32.73,Kota Bandung,32.73.08,Cidadap,32.73.08.1001,Hegarmanah
+32.73,Kota Bandung,32.73.08,Cidadap,32.73.08.1002,Ciumbuleuit
+32.73,Kota Bandung,32.73.08,Cidadap,32.73.08.1003,Ledeng
+32.73,Kota Bandung,32.73.09,Bandung Wetan,32.73.09.1001,Cihapit
+32.73,Kota Bandung,32.73.09,Bandung Wetan,32.73.09.1002,Taman Sari
+32.73,Kota Bandung,32.73.09,Bandung Wetan,32.73.09.1003,Citarum
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1001,Karasak
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1002,Nyengseret
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1003,Karang Anyar
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1004,Panjunan
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1005,Cibadak
+32.73,Kota Bandung,32.73.10,Astana Anyar,32.73.10.1006,Pelindung Hewan
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1001,Cigereleng
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1002,Ancol
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1003,Pungkur
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1004,Balong Gede
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1005,Ciseureuh
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1006,Ciateul
+32.73,Kota Bandung,32.73.11,Regol,32.73.11.1007,Pasirluyu
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1001,Gumuruh
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1002,Maleer
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1003,Cibangkong
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1004,Kacapiring
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1005,Kebon Waru
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1006,Kebon Gedang
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1007,Samoja
+32.73,Kota Bandung,32.73.12,Batununggal,32.73.12.1008,Binong
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1001,Cijagra
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1002,Lingkar Selatan
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1003,Burangrang
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1004,Paledang
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1005,Turangga
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1006,Malabar
+32.73,Kota Bandung,32.73.13,Lengkong,32.73.13.1007,Cikawao
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1001,Padasuka
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1002,Cikutra
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1003,Cicadas
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1004,Sukamaju
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1005,Sukapada
+32.73,Kota Bandung,32.73.14,Cibeunying Kidul,32.73.14.1006,Pasirlayung
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1001,Cijerah
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1002,Cibuntu
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1003,Warung Muncang
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1004,Caringin
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1005,Cigondewah Kaler
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1006,Gempol Sari
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1007,Cigondewah Rahayu
+32.73,Kota Bandung,32.73.15,Bandung Kulon,32.73.15.1008,Cigondewah Kidul
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1001,Sukapura
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1002,Kebon Jayanti
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1003,Babakan Surabaya
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1004,Cicaheum
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1005,Babakan Sari
+32.73,Kota Bandung,32.73.16,Kiaracondong,32.73.16.1006,Kebon Kangkung
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1001,Situsaeur
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1002,Kebon Lega
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1003,Cibaduyut
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1004,Mekar Wangi
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1005,Cibaduyut Kidul
+32.73,Kota Bandung,32.73.17,Bojongloa Kidul,32.73.17.1006,Cibaduyut Wetan
+32.73,Kota Bandung,32.73.18,Cibeunying Kaler,32.73.18.1001,Cihaur Geulis
+32.73,Kota Bandung,32.73.18,Cibeunying Kaler,32.73.18.1002,Sukaluyu
+32.73,Kota Bandung,32.73.18,Cibeunying Kaler,32.73.18.1003,Neglasari
+32.73,Kota Bandung,32.73.18,Cibeunying Kaler,32.73.18.1004,Cigadung
+32.73,Kota Bandung,32.73.19,Sumur Bandung,32.73.19.1001,Braga
+32.73,Kota Bandung,32.73.19,Sumur Bandung,32.73.19.1002,Merdeka
+32.73,Kota Bandung,32.73.19,Sumur Bandung,32.73.19.1003,Kebon Pisang
+32.73,Kota Bandung,32.73.19,Sumur Bandung,32.73.19.1004,Babakan Ciamis
+32.73,Kota Bandung,32.73.20,Antapani,32.73.20.1001,Antapani Kulon
+32.73,Kota Bandung,32.73.20,Antapani,32.73.20.1004,Antapani Tengah
+32.73,Kota Bandung,32.73.20,Antapani,32.73.20.1005,Antapani Kidul
+32.73,Kota Bandung,32.73.20,Antapani,32.73.20.1006,Antapani Wetan
+32.73,Kota Bandung,32.73.21,Bandung Kidul,32.73.21.1001,Batununggal
+32.73,Kota Bandung,32.73.21,Bandung Kidul,32.73.21.1002,Wates
+32.73,Kota Bandung,32.73.21,Bandung Kidul,32.73.21.1003,Mengger
+32.73,Kota Bandung,32.73.21,Bandung Kidul,32.73.21.1004,Kujangsari
+32.73,Kota Bandung,32.73.22,Buahbatu,32.73.22.1001,Sekejati
+32.73,Kota Bandung,32.73.22,Buahbatu,32.73.22.1002,Margasari
+32.73,Kota Bandung,32.73.22,Buahbatu,32.73.22.1003,Cijaura
+32.73,Kota Bandung,32.73.22,Buahbatu,32.73.22.1004,Jati Sari
+32.73,Kota Bandung,32.73.23,Rancasari,32.73.23.1001,Cipamokolan
+32.73,Kota Bandung,32.73.23,Rancasari,32.73.23.1002,Derwati
+32.73,Kota Bandung,32.73.23,Rancasari,32.73.23.1003,Manjahlega
+32.73,Kota Bandung,32.73.23,Rancasari,32.73.23.1004,Mekarmulya
+32.73,Kota Bandung,32.73.24,Arcamanik,32.73.24.1001,Sukamiskin
+32.73,Kota Bandung,32.73.24,Arcamanik,32.73.24.1002,Cisaranten Bina Harapan
+32.73,Kota Bandung,32.73.24,Arcamanik,32.73.24.1003,Cisaranten Kulon
+32.73,Kota Bandung,32.73.24,Arcamanik,32.73.24.1004,Cisaranten Endah
+32.73,Kota Bandung,32.73.25,Cibiru,32.73.25.1001,Palasari
+32.73,Kota Bandung,32.73.25,Cibiru,32.73.25.1002,Cipadung
+32.73,Kota Bandung,32.73.25,Cibiru,32.73.25.1003,Pasir Biru
+32.73,Kota Bandung,32.73.25,Cibiru,32.73.25.1004,Cisurupan
+32.73,Kota Bandung,32.73.26,Ujungberung,32.73.26.1003,Pasir Endah
+32.73,Kota Bandung,32.73.26,Ujungberung,32.73.26.1004,Cigending
+32.73,Kota Bandung,32.73.26,Ujungberung,32.73.26.1005,Pasirwangi
+32.73,Kota Bandung,32.73.26,Ujungberung,32.73.26.1006,Pasirjati
+32.73,Kota Bandung,32.73.26,Ujungberung,32.73.26.1007,Pasanggrahan
+32.73,Kota Bandung,32.73.27,Gedebage,32.73.27.1001,Cimenerang
+32.73,Kota Bandung,32.73.27,Gedebage,32.73.27.1002,Cisantren Kidul
+32.73,Kota Bandung,32.73.27,Gedebage,32.73.27.1003,Rancabolang
+32.73,Kota Bandung,32.73.27,Gedebage,32.73.27.1004,Rancanumpang
+32.73,Kota Bandung,32.73.28,Panyileukan,32.73.28.1001,Cipadung Kulon
+32.73,Kota Bandung,32.73.28,Panyileukan,32.73.28.1002,Cipadung Kidul
+32.73,Kota Bandung,32.73.28,Panyileukan,32.73.28.1003,Cipadung Wetan
+32.73,Kota Bandung,32.73.28,Panyileukan,32.73.28.1004,Mekar Mulya
+32.73,Kota Bandung,32.73.29,Cinambo,32.73.29.1001,Cisaranten Wetan
+32.73,Kota Bandung,32.73.29,Cinambo,32.73.29.1002,Pakemitan
+32.73,Kota Bandung,32.73.29,Cinambo,32.73.29.1003,Sukamulya
+32.73,Kota Bandung,32.73.29,Cinambo,32.73.29.1004,Babakan Penghulu
+32.73,Kota Bandung,32.73.30,Mandalajati,32.73.30.1001,Jatihandap
+32.73,Kota Bandung,32.73.30,Mandalajati,32.73.30.1002,Karang Pamulang
+32.73,Kota Bandung,32.73.30,Mandalajati,32.73.30.1003,Pasir Impun
+32.73,Kota Bandung,32.73.30,Mandalajati,32.73.30.1004,Sindang Jaya
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1001,Miroto
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1002,Brumbungan
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1003,Jagalan
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1004,Kranggan
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1005,Gabahan
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1006,Kembangsari
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1007,Sekayu
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1008,Pandansari
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1009,Bangunharjo
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1010,Kauman
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1011,Purwodinatan
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1012,Karang Kidul
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1013,Pekunden
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1014,Pindrikan Kidul
+33.74,Kota Semarang,33.74.01,Semarang Tengah,33.74.01.1015,Pindrikan Lor
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1001,Bandarharjo
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1002,Bulu Lor
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1003,Plombokan
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1004,Purwosari
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1005,Kuningan
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1006,Panggung Lor
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1007,Panggung Kidul
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1008,Tanjung Mas
+33.74,Kota Semarang,33.74.02,Semarang Utara,33.74.02.1009,Dadapsari
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1001,Kemijen
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1002,Rejomulyo
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1003,Mlatibaru
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1004,Kebonagung
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1005,Mlatiharjo
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1006,Bugangan
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1007,Sarirejo
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1008,Rejosari
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1009,Karangturi
+33.74,Kota Semarang,33.74.03,Semarang Timur,33.74.03.1010,Karangtempel
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1001,Tambakrejo
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1002,Kaligawe
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1003,Sawah Besar
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1004,Sambirejo
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1005,Siwalan
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1006,Pandean Lamper
+33.74,Kota Semarang,33.74.04,Gayamsari,33.74.04.1007,Gayamsari
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1001,Sembungharjo
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1002,Kudu
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1003,Karangroto
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1004,Genuksari
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1005,Banjardowo
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1006,Gebangsari
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1007,Trimulyo
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1008,Penggaron Lor
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1009,Muktiharjo Lor
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1010,Bangetayu Kulon
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1011,Bangetayu Wetan
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1012,Terboyo Kulon
+33.74,Kota Semarang,33.74.05,Genuk,33.74.05.1013,Terboyo Wetan
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1001,Penggaron Kidul
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1002,Tlogomulyo
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1003,Tlogosari Wetan
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1004,Tlogosari Kulon
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1005,Muktiharjo Kidul
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1006,Plamongansari
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1007,Gemah
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1008,Pedurungan Kidul
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1009,Pedurungan Lor
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1010,Pedurungan Tengah
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1011,Palebon
+33.74,Kota Semarang,33.74.06,Pedurungan,33.74.06.1012,Kalicari
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1001,Randusari
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1002,Bulustalan
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1003,Barusari
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1004,Mugasari
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1005,Pleburan
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1006,Wonodri
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1007,Peterongan
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1008,Lamper Lor
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1009,Lamper Kidul
+33.74,Kota Semarang,33.74.07,Semarang Selatan,33.74.07.1010,Lamper Tengah
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1001,Candi
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1002,Jatingaleh
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1003,Kaliwiru
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1004,Jomblang
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1005,Karanganyar Gunung
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1006,Tegalsari
+33.74,Kota Semarang,33.74.08,Candisari,33.74.08.1007,Wonotinggal
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1001,Karangrejo
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1002,Bendan Dhuwur
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1003,Bendan Ngisor
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1004,Sampangan
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1005,Gajahmungkur
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1006,Lempongsari
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1007,Petompon
+33.74,Kota Semarang,33.74.09,Gajahmungkur,33.74.09.1008,Bendungan
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1001,Meteseh
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1002,Rowosari
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1003,Mangunharjo
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1004,Bulusan
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1005,Kramas
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1006,Tembalang
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1007,Jangli
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1008,Tandang
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1009,Kedungmundu
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1010,Sendangguwo
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1011,Sendangmulyo
+33.74,Kota Semarang,33.74.10,Tembalang,33.74.10.1012,Sambiroto
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1001,Pudakpayung
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1002,Gedawang
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1003,Jabungan
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1004,Pedalangan
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1005,Banyumanik
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1006,Srondol Kulon
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1007,Srondol Wetan
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1008,Ngesrep
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1009,Tinjomoyo
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1010,Padangsari
+33.74,Kota Semarang,33.74.11,Banyumanik,33.74.11.1011,Sumurboto
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1001,Pakintelan
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1002,Mangunsari
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1003,Plalangan
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1004,Gunungpati
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1005,Nongkosawit
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1006,Pongangan
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1007,Ngijo
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1008,Patemon
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1009,Sekaran
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1010,Sukorejo
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1011,Sadeng
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1012,Cepoko
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1013,Jatirejo
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1014,Sumurrejo
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1015,Kalisegoro
+33.74,Kota Semarang,33.74.12,Gunungpati,33.74.12.1016,Kandri
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1001,Ngemplak Simongan
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1002,Manyaran
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1003,Krapyak
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1004,Tambakharjo
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1005,Kalibanteng Kulon
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1006,Kalibanteng Kidul
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1007,Gisikdrono
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1008,Bongsari
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1009,Bojongsalaman
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1010,Salamanmloyo
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1011,Cabean
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1012,Karangayu
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1013,Krobokan
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1014,Tawangsari
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1015,Tawangmas
+33.74,Kota Semarang,33.74.13,Semarang Barat,33.74.13.1016,Kembangarum
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1001,Cangkiran
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1002,Bubakan
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1003,Karangmalang
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1004,Polaman
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1005,Purwosari
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1006,Tambangan
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1007,Wonolopo
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1008,Mijen
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1009,Jatibarang
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1010,Kedungpane
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1011,Ngadirgo
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1012,Wonoplumbon
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1013,Jatisari
+33.74,Kota Semarang,33.74.14,Mijen,33.74.14.1014,Pesantren
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1001,Gondoriyo
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1002,Podorejo
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1003,Beringin
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1004,Purwoyoso
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1005,Kalipancur
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1006,Bambankerep
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1007,Ngaliyan
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1008,Tambakaji
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1009,Wonosari
+33.74,Kota Semarang,33.74.15,Ngaliyan,33.74.15.1010,Wates
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1001,Jerakah
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1002,Tugurejo
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1003,Karanganyar
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1004,Randugarut
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1005,Mangkang Wetan
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1006,Mangkang Kulon
+33.74,Kota Semarang,33.74.16,Tugu,33.74.16.1007,Mangunharjo
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1001,Namosain
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1002,Nunbaun Sabu
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1003,Nunbaun Delha
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1004,Nunhila
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1005,Fatufeto
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1006,Manutapen
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1007,Mantasi
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1008,Alak
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1009,Batu Plat
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1010,Manulai II
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1011,Naioni
+53.71,Kota Kupang,53.71.01,Alak,53.71.01.1012,Penkase Oeleta
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1001,Oepura
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1002,Maulafa
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1003,Penfui
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1004,Naimata
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1005,Bello
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1006,Fatukoa
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1007,Kolhua
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1008,Sikumana
+53.71,Kota Kupang,53.71.02,Maulafa,53.71.02.1009,Naikolan
+53.71,Kota Kupang,53.71.03,Kelapa Lima,53.71.03.1001,Kelapa Lima
+53.71,Kota Kupang,53.71.03,Kelapa Lima,53.71.03.1010,Oesapa
+53.71,Kota Kupang,53.71.03,Kelapa Lima,53.71.03.1011,Lasiana
+53.71,Kota Kupang,53.71.03,Kelapa Lima,53.71.03.1014,Oesapa Barat
+53.71,Kota Kupang,53.71.03,Kelapa Lima,53.71.03.1015,Oesapa Selatan
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1001,Oebobo
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1008,Oetete
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1009,Oebufu
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1010,Liliba
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1011,Fatululi
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1013,Kayu Putih
+53.71,Kota Kupang,53.71.04,Oebobo,53.71.04.1014,Tuak Daun Merah
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1001,Bakunase
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1002,Bakunase Dua
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1003,Airnona
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1004,Naikoten Satu
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1005,Naikoten Dua
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1006,Kuanino
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1007,Nunleu
+53.71,Kota Kupang,53.71.05,Kota Raja,53.71.05.1008,Fontein
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1001,Airmata
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1002,Lai Lai Bisi Kopan
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1003,Bonipoi
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1004,Solor
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1005,Tode Kisar
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1006,Merdeka
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1007,Oeba
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1008,Fatubesi
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1009,Pasir Panjang
+53.71,Kota Kupang,53.71.06,Kota Lama,53.71.06.1010,Nefonaek
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1001,Bontang Kuala
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1002,Bontang Baru
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1003,Lok Tuan
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1004,Guntung
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1005,Gunung Elai
+64.74,Kota Bontang,64.74.01,Bontang Utara,64.74.01.1006,Api-api
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1001,Tanjung Laut
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1002,Berbas Tengah
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1003,Berbas Pantai
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1004,Satimpo
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1005,Bontang Lestari
+64.74,Kota Bontang,64.74.02,Bontang Selatan,64.74.02.1006,Tanjung Laut Indah
+64.74,Kota Bontang,64.74.03,Bontang Barat,64.74.03.1001,Belimbing
+64.74,Kota Bontang,64.74.03,Bontang Barat,64.74.03.1002,Gunung Telihan
+64.74,Kota Bontang,64.74.03,Bontang Barat,64.74.03.1003,Kanaan

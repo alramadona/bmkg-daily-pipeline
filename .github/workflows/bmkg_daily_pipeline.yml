@@ -1,0 +1,95 @@
+name: BMKG Daily Weather & PM2.5 Pipeline
+
+on:
+  schedule:
+    # 00:00 UTC = 07:00 WIB (Asia/Jakarta) setiap hari
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Jalankan mode dry-run (5 kelurahan, 1 per kota)"
+        required: false
+        type: boolean
+        default: false
+      target_date:
+        description: "Tanggal target opsional (YYYY-MM-DD, kosong = hari ini)"
+        required: false
+        type: string
+        default: ""
+      force_refresh:
+        description: "Abaikan checkpoint dan unduh ulang semua data hari ini"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bmkg-daily-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run-bmkg-pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SMTP_SERVER: ${{ secrets.SMTP_SERVER }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run BMKG daily pipeline
+        id: pipeline
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          if [ -n "${{ github.event.inputs.target_date }}" ]; then
+            ARGS="$ARGS --date ${{ github.event.inputs.target_date }}"
+          fi
+          if [ "${{ github.event.inputs.force_refresh }}" = "true" ]; then
+            ARGS="$ARGS --force-refresh"
+          fi
+          python3 scripts/run_pipeline.py $ARGS
+
+      - name: Commit and push updated data & logs
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ logs/
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan data/log untuk di-commit."
+          else
+            DATE_WIB=$(TZ=Asia/Jakarta date +%Y-%m-%d)
+            git commit -m "data(bmkg): rekap harian ${DATE_WIB}"
+            git push
+          fi
+
+      - name: Send failure email via SMTP (optional if secrets configured)
+        if: failure() && env.SMTP_SERVER != ''
+        uses: dawidd6/action-send-mail@v3
+        with:
+          server_address: ${{ secrets.SMTP_SERVER }}
+          server_port: ${{ secrets.SMTP_PORT || '587' }}
+          username: ${{ secrets.SMTP_USERNAME }}
+          password: ${{ secrets.SMTP_PASSWORD }}
+          subject: "[GAGAL] Pipeline Harian BMKG - ${{ github.repository }}"
+          to: ${{ secrets.ALERT_EMAIL_TO }}
+          from: "BMKG Pipeline Bot <${{ secrets.SMTP_USERNAME }}>"
+          body: |
+            Pipeline otomatis harian BMKG mengalami kegagalan.
+
+            Repository : ${{ github.repository }}
+            Workflow   : ${{ github.workflow }}
+            Run URL    : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+
+            Silakan cek log pada tautan Run URL di atas atau di folder logs/.

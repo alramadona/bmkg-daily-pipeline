@@ -1,0 +1,3 @@
+2026-12-30T04:08:53Z [INFO] === Mulai Dry-Run 5 Kelurahan | date=2026-12-30 ===
+2026-12-30T04:08:53Z [INFO] PM2.5 aktif: 19 stasiun BMKG.
+2026-12-30T04:08:59Z [INFO] === Selesai Dry-Run | sukses=5 | gagal=0 | baris=95 | durasi=6.1s ===
