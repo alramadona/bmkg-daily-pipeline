@@ -9,8 +9,8 @@
     "31.73": {
       "nama_kota": "Kota Administrasi Jakarta Barat",
       "timezone": "Asia/Jakarta",
-      "station_aliases": [],
-      "_note": "Tidak ada stasiun PM2.5 BMKG di dalam wilayah ADM2 31.73. Stasiun DKI terdekat adalah 'Kemayoran' (Jakarta Pusat)."
+      "station_aliases": ["Kemayoran"],
+      "station_note": "stasiun DKI terdekat di Jakarta Pusat (efektif mulai 2027-01-01)"
     },
     "32.73": {
       "nama_kota": "Kota Bandung",

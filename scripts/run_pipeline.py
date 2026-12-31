@@ -536,11 +536,13 @@ def main() -> int:
         matched = match_pm25_station(pm25_stations, cfg.get("station_aliases", []))
         city_station_match[kode_kota] = matched
         if matched:
+            note_str = f" ({cfg['station_note']})" if cfg.get("station_note") else ""
             logger.info(
-                "PM2.5 %s (%s): stasiun aktif '%s' | nilai=%s µg/m³ | kategori=%s | waktu=%s",
+                "PM2.5 %s (%s): stasiun aktif '%s'%s | nilai=%s µg/m³ | kategori=%s | waktu=%s",
                 kode_kota,
                 cfg["nama_kota"],
                 matched.get("location"),
+                note_str,
                 matched.get("pm25"),
                 matched.get("category"),
                 matched.get("time"),

@@ -5,12 +5,12 @@ Pipeline otomatisasi harian (GitHub Actions) untuk mengunduh, memproses, dan mer
 | Kode ADM2 | Kota | Zona Waktu | Jumlah Kecamatan | Jumlah Kelurahan | Stasiun PM2.5 BMKG |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | `33.74` | Kota Semarang | WIB (`Asia/Jakarta`) | 16 | 177 | `Semarang` |
-| `31.73` | Kota Administrasi Jakarta Barat | WIB (`Asia/Jakarta`) | 8 | 56 | Tidak ada (`NULL`)* |
+| `31.73` | Kota Administrasi Jakarta Barat | WIB (`Asia/Jakarta`) | 8 | 56 | `Kemayoran`* |
 | `32.73` | Kota Bandung | WIB (`Asia/Jakarta`) | 30 | 151 | Tidak ada (`NULL`) |
 | `64.74` | Kota Bontang | WITA (`Asia/Makassar`) | 3 | 15 | Tidak ada (`NULL`) |
 | `53.71` | Kota Kupang | WITA (`Asia/Makassar`) | 6 | 51 | Tidak ada (`NULL`) |
 
-> \*Stasiun PM2.5 BMKG terdekat di DKI Jakarta berada di `Kemayoran` (Jakarta Pusat). Secara default tidak dipetakan ke Jakarta Barat agar ketat per ADM2; dapat diubah di `config/pm25_station_map.json` bila diinginkan.
+> \*Tidak ada stasiun pemantau PM2.5 BMKG di dalam wilayah ADM2 `31.73` (Kota Administrasi Jakarta Barat). Efektif mulai **1 Januari 2027**, data PM2.5 untuk seluruh 56 kelurahan di Jakarta Barat dipetakan ke stasiun BMKG aktif terdekat di DKI Jakarta, yaitu **`Kemayoran`** (Jakarta Pusat), dengan `source_granularity=station` dan `station_name=Kemayoran`. Konfigurasi ini dapat diubah kapan saja di `config/pm25_station_map.json`.
 
 ## Sumber Data & Atribusi
 **Sumber Data: Badan Meteorologi, Klimatologi, dan Geofisika (BMKG)**
