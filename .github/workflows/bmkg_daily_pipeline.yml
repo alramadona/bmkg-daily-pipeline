@@ -72,7 +72,14 @@ jobs:
           else
             DATE_WIB=$(TZ=Asia/Jakarta date +%Y-%m-%d)
             git commit -m "data(bmkg): rekap harian ${DATE_WIB}"
-            git push
+            # Rebase ke main terbaru sebelum push (jika ada commit baru selama run berjalan)
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME:-main}" && git push && exit 0
+              echo "Push gagal (percobaan $i/3), mencoba lagi..."
+              sleep $((i * 10))
+            done
+            echo "Gagal push setelah 3 percobaan." >&2
+            exit 1
           fi
 
       - name: Send failure email via SMTP (optional if secrets configured)
