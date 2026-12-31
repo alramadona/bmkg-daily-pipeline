@@ -458,7 +458,7 @@ def main() -> int:
     parser.add_argument(
         "--dry-run",
         action="store_true",
-        help="Mode uji coba: hanya proses 5 kelurahan (1 per kota) dan tulis ke data/csv/dry_run/.",
+        help="Mode uji coba: hanya proses 1 kelurahan per kota target (6 kelurahan) dan tulis ke data/csv/dry_run/.",
     )
     parser.add_argument(
         "--force-refresh",

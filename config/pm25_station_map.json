@@ -1,5 +1,5 @@
 {
-  "_comment": "Pemetaan resmi stasiun PM2.5 BMKG (https://www.bmkg.go.id/publik/pm25) ke 5 kota target. Isi null jika tidak ada stasiun BMKG aktif di dalam kota tersebut (data akan dicatat kosong/NULL tanpa estimasi).",
+  "_comment": "Pemetaan resmi stasiun PM2.5 BMKG (https://www.bmkg.go.id/publik/pm25) ke 6 kota target. Untuk kota tanpa stasiun di dalam ADM2 yang dipetakan ke stasiun terdekat, sumber stasiun dicatat eksplisit pada station_name dan station_note. Kota tanpa stasiun aktif/terdekat yang dipetakan dibiarkan kosong (NULL tanpa estimasi).",
   "cities": {
     "33.74": {
       "nama_kota": "Kota Semarang",
@@ -17,10 +17,17 @@
       "timezone": "Asia/Jakarta",
       "station_aliases": []
     },
+    "34.71": {
+      "nama_kota": "Kota Yogyakarta",
+      "timezone": "Asia/Jakarta",
+      "station_aliases": ["Sleman"],
+      "station_note": "stasiun DIY terdekat di Mlati, Sleman (efektif mulai 2027-01-01)"
+    },
     "64.74": {
       "nama_kota": "Kota Bontang",
       "timezone": "Asia/Makassar",
-      "station_aliases": []
+      "station_aliases": ["Samarinda"],
+      "station_note": "stasiun Kaltim terdekat di Samarinda (efektif mulai 2027-01-01)"
     },
     "53.71": {
       "nama_kota": "Kota Kupang",

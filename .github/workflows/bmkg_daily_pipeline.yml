@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "Jalankan mode dry-run (5 kelurahan, 1 per kota)"
+        description: "Jalankan mode dry-run (6 kelurahan, 1 per kota)"
         required: false
         type: boolean
         default: false
