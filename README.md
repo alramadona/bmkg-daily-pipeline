@@ -21,7 +21,7 @@ Pipeline otomatisasi harian (GitHub Actions) untuk mengunduh, memproses, dan mer
 - `config/master_wilayah_adm4.csv` — Master 450 kelurahan (Kota → Kecamatan → Kelurahan) tervalidasi.
 - `config/pm25_station_map.json` — Konfigurasi zona waktu & pemetaan stasiun PM2.5 per kota.
 - `scripts/run_pipeline.py` — Skrip Python 3 (stdlib only, tanpa dependensi eksternal) dengan *rate limiting* (`1.35s`/request), *exponential backoff* (HTTP 429/5xx), *checkpoint/resume*, agregasi zona waktu lokal, dan output CSV idempotent.
-- `.github/workflows/bmkg_daily_pipeline.yml` — Jadwal otomatis harian pukul **07:00 WIB (`00:00 UTC`)** + notifikasi email saat gagal.
+- `.github/workflows/bmkg_daily_pipeline.yml` — Jadwal otomatis harian pukul **06:23 WIB (`23:23 UTC`)** + notifikasi email saat gagal.
 - `data/raw/YYYY-MM-DD/` — Arsip JSON mentah harian & `_checkpoint.json`.
 - `data/csv/rekap_harian_master.csv` — Master CSV *long/tidy* lintas hari.
 - `data/csv/harian/rekap_YYYY-MM-DD.csv` — Salinan CSV khusus tanggal berjalan.

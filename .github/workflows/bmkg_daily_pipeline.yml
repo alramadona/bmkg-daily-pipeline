@@ -2,8 +2,9 @@ name: BMKG Daily Weather & PM2.5 Pipeline
 
 on:
   schedule:
-    # 00:00 UTC = 07:00 WIB (Asia/Jakarta) setiap hari
-    - cron: "0 0 * * *"
+    # 23:23 UTC = 06:23 WIB (Asia/Jakarta) setiap hari.
+    # Sengaja di luar menit ke-0 agar tidak tertunda/terlewat saat antrean GitHub padat.
+    - cron: "23 23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
