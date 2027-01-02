@@ -1,0 +1,146 @@
+[
+  {
+    "location": "Medan",
+    "lat": 3.59,
+    "lon": 98.85,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 45,
+    "category": "Sedang"
+  },
+  {
+    "location": "Kemayoran",
+    "lat": -6.15599,
+    "lon": 106.84251,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 34.1,
+    "category": "Sedang"
+  },
+  {
+    "location": "Talang Betutu Palembang",
+    "lat": -2.94,
+    "lon": 104.7,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 18.3,
+    "category": "Sedang"
+  },
+  {
+    "location": "Muaro Jambi",
+    "lat": -1.635,
+    "lon": 103.646,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 18,
+    "category": "Sedang"
+  },
+  {
+    "location": "Kota Jambi",
+    "lat": -1.63,
+    "lon": 103.64,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 14.8,
+    "category": "Baik"
+  },
+  {
+    "location": "Musi 2 Palembang",
+    "lat": -3.031,
+    "lon": 104.72,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 14.8,
+    "category": "Baik"
+  },
+  {
+    "location": "Maros",
+    "lat": -4.997,
+    "lon": 119.57,
+    "time": "2027-01-02T10:00:00+08:00",
+    "pm25": 11.1,
+    "category": "Baik"
+  },
+  {
+    "location": "Semarang",
+    "lat": -6.985,
+    "lon": 110.381,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 10.6,
+    "category": "Baik"
+  },
+  {
+    "location": "Bengkulu",
+    "lat": -3.865,
+    "lon": 102.312,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 9.1,
+    "category": "Baik"
+  },
+  {
+    "location": "Indrapuri",
+    "lat": 5.404,
+    "lon": 95.475,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 8.2,
+    "category": "Baik"
+  },
+  {
+    "location": "Banjarbaru",
+    "lat": -3.475,
+    "lon": 114.856,
+    "time": "2027-01-02T10:00:00+08:00",
+    "pm25": 7.5,
+    "category": "Baik"
+  },
+  {
+    "location": "Kubu Raya",
+    "lat": -0.14,
+    "lon": 109.45,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 7.2,
+    "category": "Baik"
+  },
+  {
+    "location": "Palangkaraya",
+    "lat": -2.22611,
+    "lon": 113.945,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 6.9,
+    "category": "Baik"
+  },
+  {
+    "location": "Sleman",
+    "lat": -7.731,
+    "lon": 110.354,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 5.6,
+    "category": "Baik"
+  },
+  {
+    "location": "Kotabaru",
+    "lat": -3.3,
+    "lon": 116.17,
+    "time": "2027-01-02T10:00:00+08:00",
+    "pm25": 5.2,
+    "category": "Baik"
+  },
+  {
+    "location": "Sorong",
+    "lat": -0.883,
+    "lon": 131.298,
+    "time": "2027-01-02T11:00:00+09:00",
+    "pm25": 2.4,
+    "category": "Baik"
+  },
+  {
+    "location": "Kototabang",
+    "lat": -0.251,
+    "lon": 100.382,
+    "time": "2027-01-02T09:00:00+07:00",
+    "pm25": 2,
+    "category": "Baik"
+  },
+  {
+    "location": "Lore Lindu",
+    "lat": -1.65,
+    "lon": 120.183,
+    "time": "2027-01-02T10:00:00+08:00",
+    "pm25": 0.6,
+    "category": "Baik"
+  }
+]
